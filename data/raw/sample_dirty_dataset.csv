@@ -1,0 +1,226 @@
+Customer_ID,Name,Email,Phone,Age,Gender,Country,Registration_Date,Purchase_Amount
+99,  iris wilson , iris.wilson@Example.COM ,+1-555-3196,29.0,female ,Canada,14-Mar-2020,
+47,  iris Smith, iris.Smith@Example.COM ,,-5.0,female ,india ,02-25-2024,335.24
+100,BOB Anderson, BOB.Anderson@@Example.COM ,555.543.1125,34.0,,GERMANY,11-23-2019,1276.99
+23,jack  Taylor, jack.Taylor@@Example.COM ,+1-555-8081,58.0,,GERMANY,09-03-2019,1177.35
+79, Charlie JONES, Charlie.JONES@Example.COM ,555.760.1477,18.0,female ,united states,"February 20, 2019",1960.51
+122,frank JONES, frank.JONES@Example.COM ,555.962.9660,49.0,female ,india ,12-08-2021,1794.51
+185,diana  Smith, diana.Smith@Example.COM ,5552780288,28.0,unknown,Canada,24/12/2023,497.13
+169,  iris wilson ,,not-a-number,73.0,f,united kingdom,31/02/2023,1555.83
+25,diana  wilson ,,555.961.4762,46.0,f,France,"January 03, 2023",975.88
+190,Grace Anderson, Grace.Anderson@Example.COM ,555.861.8685,37.0,unknown,,20/07/2023,1266.24
+12,  iris Smith, iris.Smith@Example.COM ,+1-555-1712,23.0,Female,united kingdom,31/02/2023,611.38
+40,Grace MOORE, Grace.MOORE@Example.COM ,,-5.0,male,Canada,"August 09, 2021",576.46
+75, Charlie JONES, Charlie.JONES@Example.COM ,5559195743,35.0,unknown,Germany,11-01-2022,15.83
+166,frank wilson , frank.wilson@Example.COM ,(555) 285-6429,32.0,Female,united kingdom,09-03-2024,532.76
+3, Charlie thomas, Charlie.thomas@Example.COM ,555.264.9339,,female ,INDIA,05-23-2022,889.61
+102,henry thomas, henry.thomas@@Example.COM ,5553979962,47.0,Female,France,19-Oct-2021,
+166,frank wilson , frank.wilson@Example.COM ,(555) 285-6429,32.0,Female,united kingdom,09-03-2024,532.76
+109,Grace MOORE, Grace.MOORE@Example.COM ,(555) 964-6886,79.0,male,France,"April 23, 2019",1501.22
+91,  iris Anderson, iris.Anderson@Example.COM ,+1-555-5446,21.0,Other,germany,2018-04-16,350.12
+183,BOB MOORE,BOB.at.MOORE.com,5554773708,29.0,M,Canada,10-May-2022,819.27
+151, Charlie brown,,not-a-number,71.0,,GERMANY,2024-11-07,
+142, Charlie MOORE,Charlie.at.MOORE.com,+1-555-6931,69.0,FEMALE,France,"February 25, 2020",1189.69
+85,jack Anderson, jack.Anderson@Example.COM ,555.806.6498,-5.0,female ,Germany,31/02/2023,826.56
+58,  iris Anderson, iris.Anderson@Example.COM ,555.513.5818,70.0,male,UK,06/08/2021,1067.78
+116,henry MOORE, henry.MOORE@Example.COM ,5553291851,32.0,,GERMANY,15/11/2020,1707.42
+149, Charlie brown, Charlie.brown@Example.COM ,+1-555-7825,18.0,unknown,india ,10/10/2018,818.88
+171, Charlie thomas, Charlie.thomas@Example.COM ,5555338276,69.0,f,germany,2024-02-05,1111.06
+105, Charlie MOORE, Charlie.MOORE@Example.COM ,not-a-number,19.0,Female,united kingdom,"December 19, 2022",618.53
+123,frank brown, frank.brown@Example.COM ,,36.0,unknown,united states,12-21-2021,-115.0
+71,Grace Smith, Grace.Smith@Example.COM ,5559714792,250.0,unknown,France,12-Apr-2021,607.35
+86,alice MOORE, alice.MOORE@Example.COM ,(555) 237-4678,54.0,FEMALE,united kingdom,25/04/2022,839.71
+158,Grace Anderson,Grace.at.Anderson.com,+1-555-2465,33.0,f,France,,202.35
+139,henry thomas, henry.thomas@Example.COM ,,74.0,unknown,Germany,2024-01-10,1627.25
+106,  IRIS SMITH, iris.Smith@Example.COM ,,35.0,M,Germany,09-15-2019,1963.7
+66,  iris  Taylor, iris.Taylor@Example.COM ,(555) 703-7574,250.0,M,germany,10-18-2023,731.56
+181,  iris MOORE, iris.MOORE@Example.COM ,not-a-number,50.0,,U.S.A.,08-05-2023,1895.33
+141,frank thomas, frank.thomas@Example.COM ,+1-555-3858,250.0,female ,France,01/05/2020,335.15
+180,alice  Taylor, alice.Taylor@Example.COM ,555.986.8613,20.0,Other,INDIA,08-Jun-2024,
+83,henry wilson , henry.wilson@Example.COM ,5559465348,27.0,unknown, India,31/02/2023,1019.16
+61,henry MOORE, henry.MOORE@Example.COM ,555.570.9422,26.0,Other,INDIA,2024-12-05,1189.4
+132,BOB Smith, BOB.Smith@Example.COM ,not-a-number,49.0,,Canada,06-01-2019,865.5
+10,  iris Smith, iris.Smith@Example.COM ,not-a-number,47.0,FEMALE,INDIA,2022-04-22,920.54
+19,BOB MOORE, BOB.MOORE@Example.COM ,+1-555-7296,250.0,unknown,USA,13/10/2023,548.12
+114,  iris JONES, iris.JONES@Example.COM ,555.765.7654,67.0,M,united states,"January 25, 2020",1245.69
+81,BOB MOORE,,555.182.7931,41.0,Male,GERMANY,08-13-2024,1569.24
+95,diana  Smith,diana.at.Smith.com,555.399.1096,30.0,M,UK,31/02/2023,1052.55
+67,henry wilson , henry.wilson@Example.COM ,not-a-number,27.0,Other,united states,12-15-2018,769.72
+22,  iris brown,iris.at.brown.com,not-a-number,,M,united states,03/08/2022,834.54
+106,  iris Smith, iris.Smith@Example.COM ,,35.0,M,Germany,09-15-2019,1963.7
+98, Charlie thomas, Charlie.thomas@Example.COM ,5555317462,47.0,FEMALE,INDIA,"February 09, 2024",-98.0
+15,henry JONES, henry.JONES@@Example.COM ,+1-555-6012,68.0,f,united kingdom,31/02/2023,338.11
+28,Grace wilson ,Grace.at.wilson.com,555.371.5985,24.0,Female, India,04-Sep-2022,1320.55
+135,  iris Smith, iris.Smith@Example.COM ,,62.0,FEMALE,Germany,2019-02-17,280.72
+41,  iris  Taylor, iris.Taylor@Example.COM ,(555) 963-9322,52.0,unknown,GERMANY,"August 23, 2019",284.98
+46,  iris  Taylor, iris.Taylor@Example.COM ,5559632290,-5.0,FEMALE,france,02/11/2018,1190.9
+157,EVE MOORE, EVE.MOORE@Example.COM ,,42.0,unknown,USA,02-09-2023,1370.7
+32,alice MOORE, alice.MOORE@Example.COM ,5554915873,78.0,f,united kingdom,31/02/2023,1783.9
+172,diana  Smith, diana.Smith@Example.COM ,(555) 286-2479,41.0,Male,france,02-25-2018,646.46
+135,  iris Smith, iris.Smith@Example.COM ,,62.0,FEMALE,Germany,2019-02-17,280.72
+33,frank wilson , frank.wilson@Example.COM ,555.860.9016,73.0,unknown,france,07-13-2018,1545.16
+14,Grace  Taylor, Grace.Taylor@Example.COM ,,36.0,Female,france,04-Aug-2021,1568.88
+133,diana  thomas, diana.thomas@Example.COM ,+1-555-3997,,Other,USA,09/03/2019,488.75
+110,EVE Smith, EVE.Smith@Example.COM ,+1-555-7603,-5.0,Female,UK,07-21-2018,981.95
+179,diana   Taylor, diana.Taylor@Example.COM ,+1-555-6923,50.0,unknown,France,31/02/2023,358.58
+29,BOB JONES, BOB.JONES@Example.COM ,(555) 756-7542,24.0,FEMALE,india ,,1832.44
+64,BOB  Taylor, BOB.Taylor@Example.COM ,+1-555-5193,48.0,M,united states,"August 04, 2019",243.87
+56,EVE Smith, EVE.Smith@Example.COM ,(555) 489-5300,32.0,Other,united kingdom,14-May-2020,658.35
+193,  iris  Taylor, iris.Taylor@Example.COM ,555.315.6455,57.0,Male,UK,2020-04-07,1173.99
+16,alice  Taylor,alice.at.Taylor.com,+1-555-4008,61.0,male,united kingdom,"September 05, 2021",1004.58
+103,BOB JONES, BOB.JONES@Example.COM ,555.487.9185,54.0,unknown,U.S.A.,11-11-2018,1000.14
+59,henry wilson , henry.wilson@Example.COM ,not-a-number,63.0,male,UK,03-17-2018,-350.0
+175,diana  brown, diana.brown@Example.COM ,5558150112,58.0,unknown,GERMANY,21/01/2022,1588.3
+37,diana  thomas, diana.thomas@Example.COM ,,18.0,,germany,03-08-2019,1356.93
+97, Charlie JONES, Charlie.JONES@@Example.COM ,+1-555-8213,70.0,f,GERMANY,31/02/2023,164.7
+182,Grace wilson , Grace.wilson@Example.COM ,not-a-number,250.0,female ,France,2020-11-16,1440.97
+52,diana  JONES, diana.JONES@Example.COM ,,24.0,male,U.S.A.,11-03-2018,
+188,alice brown, alice.brown@Example.COM ,,62.0,,GERMANY,"July 11, 2024",1372.43
+155,BOB Smith, BOB.Smith@Example.COM ,not-a-number,73.0,M,GERMANY,17/05/2022,1219.44
+96,diana   Taylor, diana.Taylor@Example.COM ,(555) 247-7402,75.0,,USA,16/12/2024,1678.94
+64,BOB  Taylor, BOB.Taylor@Example.COM ,+1-555-5193,48.0,M,united states,"August 04, 2019",243.87
+126, Charlie MOORE,Charlie.at.MOORE.com,555.874.5285,79.0,f,canada,07-Sep-2022,1805.6
+167,henry Anderson, henry.Anderson@Example.COM ,,21.0,male,france,03-07-2021,1421.94
+127,diana  wilson , diana.wilson@Example.COM ,(555) 340-8087,52.0,,canada,12-Feb-2020,1910.92
+154,frank Anderson, frank.Anderson@Example.COM ,555.552.1898,30.0,male,GERMANY,13-Sep-2021,1958.55
+38,Grace Anderson, Grace.Anderson@Example.COM ,(555) 971-2096,61.0,M,united states,"July 12, 2023",1609.23
+146, Charlie brown, Charlie.brown@Example.COM ,+1-555-5024,78.0,M,united kingdom,,41.23
+89,BOB brown, BOB.brown@Example.COM ,,63.0,female ,France,11-04-2021,1009.75
+178,EVE Anderson, EVE.Anderson@Example.COM ,(555) 453-2378,43.0,Other,France,13-Sep-2023,1321.6
+115,frank Anderson, frank.Anderson@Example.COM ,(555) 310-8722,49.0,M,Germany,2019-09-15,805.7
+50, Charlie MOORE, Charlie.MOORE@Example.COM ,(555) 821-4542,49.0,Female,France,2023-11-22,91.73
+118,EVE JONES, EVE.JONES@Example.COM ,+1-555-8796,45.0,unknown,france,2023-06-22,1997.49
+6,BOB brown, BOB.brown@Example.COM ,5557147439,75.0,unknown,united kingdom,2023-05-27,655.02
+18,BOB Smith, BOB.Smith@Example.COM ,+1-555-6464,77.0,f,canada,14-Nov-2020,535.41
+134,alice Anderson, alice.Anderson@Example.COM ,,64.0,unknown,France,31/02/2023,1861.12
+198,  iris MOORE,,not-a-number,46.0,Male,U.S.A.,,1665.9
+200,jack MOORE, jack.MOORE@@Example.COM ,not-a-number,19.0,Male,USA,02-03-2021,-344.0
+148,Grace JONES,,555.775.7097,62.0,Other,canada,"July 08, 2023",1966.92
+87,alice wilson , alice.wilson@@Example.COM ,555.232.3030,53.0,male,germany,16/07/2020,1297.66
+63,jack  Taylor, jack.Taylor@Example.COM ,5552164061,53.0,,Canada,"July 13, 2018",1047.65
+65,alice  Taylor, alice.Taylor@Example.COM ,5555393740,250.0,f,Germany,12/09/2022,1549.77
+27,EVE  Taylor, EVE.Taylor@Example.COM ,,19.0,unknown,,2020-10-01,
+117,henry MOORE, henry.MOORE@Example.COM ,not-a-number,250.0,unknown,united states,2020-02-08,1773.68
+42,  iris thomas, iris.thomas@Example.COM ,(555) 773-4771,54.0,Other,canada,12-20-2019,937.43
+53,frank Smith, frank.Smith@Example.COM ,+1-555-1467,70.0,FEMALE,canada,"November 07, 2023",1605.04
+164,BOB  Taylor,BOB.at.Taylor.com,555.248.1736,46.0,female ,UK,24-Feb-2019,1170.53
+195,EVE wilson , EVE.wilson@Example.COM ,5558552563,,Other,GERMANY,19-Feb-2019,-389.0
+107, Charlie brown, Charlie.brown@Example.COM ,(555) 821-6582,65.0,Male,united states,14-Nov-2022,1926.61
+82,diana  thomas, diana.thomas@Example.COM ,(555) 672-8853,33.0,,france,"July 09, 2024",1158.14
+8, Charlie  Taylor, Charlie.Taylor@Example.COM ,,57.0,,france,09/02/2022,1665.36
+92,EVE MOORE,,(555) 756-3824,18.0,M,france,"October 20, 2021",747.66
+181,  IRIS MOORE, iris.MOORE@Example.COM ,not-a-number,50.0,,U.S.A.,08-05-2023,1895.33
+149, Charlie brown, Charlie.brown@Example.COM ,+1-555-7825,18.0,unknown,india ,10/10/2018,818.88
+71,Grace Smith, Grace.Smith@Example.COM ,5559714792,250.0,unknown,France,12-Apr-2021,607.35
+187,BOB JONES, BOB.JONES@Example.COM ,,51.0,Male,united kingdom,26/10/2022,1222.07
+129,  iris JONES, iris.JONES@Example.COM ,555.614.1589,46.0,unknown,india ,,1034.6
+9,BOB Smith, BOB.Smith@Example.COM ,(555) 823-8574,32.0,female ,united states,04-Aug-2022,403.82
+121,frank Smith, frank.Smith@Example.COM ,+1-555-1741,36.0,unknown,france,"December 18, 2021",689.87
+80,frank MOORE, frank.MOORE@@Example.COM ,+1-555-7744,18.0,Female,united kingdom,2018-03-24,1420.61
+140, Charlie wilson , Charlie.wilson@@Example.COM ,,36.0,Other,Canada,12-Jul-2019,-321.0
+144, Charlie MOORE, Charlie.MOORE@Example.COM ,+1-555-2092,52.0,Female,canada,16-Jul-2024,258.19
+30,alice Anderson, alice.Anderson@Example.COM ,+1-555-9775,51.0,unknown,Canada,23/04/2020,1617.46
+4,henry JONES, henry.JONES@Example.COM ,not-a-number,71.0,,France,2023-04-18,1517.39
+40,Grace MOORE, Grace.MOORE@Example.COM ,,-5.0,male,Canada,"August 09, 2021",576.46
+51, Charlie wilson ,,+1-555-8659,33.0,,france,2022-07-26,103.26
+78,alice brown, alice.brown@Example.COM ,+1-555-5105,51.0,Other,INDIA,18/07/2023,1703.01
+196,diana  brown,diana.at.brown.com,not-a-number,35.0,,Canada,05/12/2019,848.49
+112,alice thomas,alice.at.thomas.com,+1-555-4703,67.0,,Canada,13-Dec-2019,78.76
+130,henry Anderson, henry.Anderson@Example.COM ,5552004403,57.0,f,france,2020-10-02,1397.89
+55,Grace Anderson,Grace.at.Anderson.com,555.849.5164,41.0,f,France,"August 07, 2022",283.84
+44,diana  thomas, diana.thomas@Example.COM ,+1-555-8170,71.0,FEMALE,canada,08-Aug-2023,751.5
+159,  iris wilson , iris.wilson@Example.COM ,not-a-number,,male,france,"March 27, 2021",1046.41
+49,frank  Taylor, frank.Taylor@Example.COM ,,-5.0,Male,united kingdom,,1363.03
+170,diana   Taylor,diana.at.Taylor.com,5555767710,42.0,Other,INDIA,"October 12, 2021",267.85
+60,  iris brown, iris.brown@Example.COM ,not-a-number,57.0,M,,,1452.8
+54,EVE MOORE, EVE.MOORE@Example.COM ,not-a-number,66.0,f,united states,23-Feb-2023,1030.87
+21,  iris MOORE,,555.870.1175,48.0,Male,U.S.A.,,867.03
+125,BOB Smith, BOB.Smith@Example.COM ,not-a-number,,female ,india ,"July 07, 2018",1568.73
+92,EVE MOORE,,(555) 756-3824,18.0,M,france,"October 20, 2021",747.66
+165,alice brown, alice.brown@Example.COM ,,69.0,female ,GERMANY,"February 21, 2020",1545.84
+77,diana  thomas, diana.thomas@Example.COM ,+1-555-7021,70.0,Other,france,23/10/2022,85.1
+185,diana  Smith, diana.Smith@Example.COM ,5552780288,28.0,unknown,Canada,24/12/2023,497.13
+108, Charlie Anderson, Charlie.Anderson@Example.COM ,not-a-number,25.0,Male,india ,2021-09-22,1108.44
+89,BOB BROWN, BOB.brown@Example.COM ,,63.0,female ,France,11-04-2021,1009.75
+13,BOB JONES, BOB.JONES@Example.COM ,not-a-number,31.0,M,,"May 27, 2019",471.71
+17,jack MOORE, jack.MOORE@Example.COM ,5555015406,28.0,male,Canada,2020-03-09,1262.41
+48,diana  MOORE, diana.MOORE@Example.COM ,5555100920,25.0,female ,Germany,"January 20, 2021",
+163,EVE  Taylor, EVE.Taylor@Example.COM ,(555) 223-9470,44.0,,france,2018-10-23,1235.43
+120, Charlie Smith, Charlie.Smith@Example.COM ,5559237687,31.0,, India,04-May-2021,733.93
+22,  iris brown,iris.at.brown.com,not-a-number,,M,united states,03/08/2022,834.54
+147,frank MOORE, frank.MOORE@Example.COM ,not-a-number,72.0,male,germany,17-Apr-2023,1109.31
+191,alice thomas, alice.thomas@Example.COM ,(555) 830-4006,74.0,Female,UK,,1848.13
+131,BOB Anderson, BOB.Anderson@Example.COM ,555.371.5414,32.0,Other,india ,"February 01, 2020",-152.0
+132,BOB Smith, BOB.Smith@Example.COM ,not-a-number,49.0,,Canada,06-01-2019,865.5
+74,EVE wilson , EVE.wilson@Example.COM ,5559073299,71.0,unknown,india ,"March 07, 2018",290.33
+31, Charlie thomas,Charlie.at.thomas.com,,56.0,female ,united kingdom,2021-11-07,1872.41
+162,jack wilson , jack.wilson@@Example.COM ,555.910.1946,56.0,female ,germany,2024-05-26,148.29
+34,BOB wilson ,,555.468.4362,-5.0,,Canada,21-Sep-2018,528.61
+161,  iris brown, iris.brown@Example.COM ,(555) 686-7060,32.0,,germany,"February 08, 2019",1530.78
+87,alice wilson , alice.wilson@@Example.COM ,555.232.3030,53.0,male,germany,16/07/2020,1297.66
+156,henry MOORE, henry.MOORE@Example.COM ,+1-555-3871,,female ,canada,07-26-2022,-257.0
+199,alice Smith, alice.Smith@Example.COM ,(555) 617-2587,250.0,M,USA,2021-03-14,1373.9
+124,EVE brown, EVE.brown@Example.COM ,5558691523,32.0,M,india ,31/02/2023,648.37
+35,  IRIS JONES, iris.JONES@Example.COM ,555.316.1287,-5.0,female ,USA,25/10/2018,362.64
+101,jack thomas,jack.at.thomas.com,,,unknown,UK,20-Jan-2022,1081.36
+150,  iris wilson , iris.wilson@Example.COM ,,42.0,Female,india ,2019-09-13,1923.29
+174,diana  JONES, diana.JONES@Example.COM ,,70.0,M,USA,"October 25, 2019",686.07
+156,henry MOORE, henry.MOORE@Example.COM ,+1-555-3871,,female ,canada,07-26-2022,-257.0
+179,diana   Taylor, diana.Taylor@Example.COM ,+1-555-6923,50.0,unknown,France,31/02/2023,358.58
+62,alice brown,,not-a-number,76.0,male,united kingdom,"April 20, 2018",194.62
+36,BOB Anderson, BOB.Anderson@Example.COM ,+1-555-2379,30.0,Female,germany,04-27-2019,1943.79
+11,EVE brown, EVE.brown@Example.COM ,,45.0,unknown,UK,"August 13, 2022",1132.65
+59,henry wilson , henry.wilson@Example.COM ,not-a-number,63.0,male,UK,03-17-2018,-350.0
+72,diana  wilson , diana.wilson@Example.COM ,5551995295,42.0,Other,INDIA,31/02/2023,1759.0
+34,BOB wilson ,,555.468.4362,-5.0,,Canada,21-Sep-2018,528.61
+69,henry wilson ,,not-a-number,76.0,Other,united states,02-08-2020,1275.96
+94,frank JONES, frank.JONES@Example.COM ,,60.0,female ,Germany,21-Sep-2019,
+160, Charlie  Taylor, Charlie.Taylor@Example.COM ,+1-555-2671,-5.0,M,GERMANY,14/01/2018,1918.87
+119,jack  Taylor, jack.Taylor@Example.COM ,(555) 366-7976,25.0,Other,INDIA,2022-03-27,1403.26
+145, Charlie JONES, Charlie.JONES@Example.COM ,5555825803,28.0,FEMALE,France,03-08-2022,105.79
+2,diana  Smith, diana.Smith@Example.COM ,,65.0,f,canada,2023-10-14,903.52
+81,BOB MOORE,,555.182.7931,41.0,Male,GERMANY,08-13-2024,1569.24
+84,jack wilson , jack.wilson@Example.COM ,555.921.5267,25.0,Female,UK,2024-02-26,612.89
+10,  iris Smith, iris.Smith@Example.COM ,not-a-number,47.0,FEMALE,INDIA,2022-04-22,920.54
+88,  iris Anderson, iris.Anderson@Example.COM ,(555) 627-6871,66.0,Other,germany,2020-07-06,1253.89
+138,  iris MOORE, iris.MOORE@Example.COM ,(555) 867-5798,73.0,Male,GERMANY,24-Dec-2023,512.26
+5,EVE JONES, EVE.JONES@Example.COM ,5559038089,60.0,FEMALE, India,10-06-2023,936.11
+39,diana  wilson , diana.wilson@Example.COM ,+1-555-2797,-5.0,Other,united states,"June 04, 2018",1855.49
+194,henry  Taylor, henry.Taylor@Example.COM ,5558344503,36.0,unknown,GERMANY,"July 05, 2024",19.98
+35,  iris JONES, iris.JONES@Example.COM ,555.316.1287,-5.0,female ,USA,25/10/2018,362.64
+113,Grace Smith, Grace.Smith@Example.COM ,not-a-number,24.0,FEMALE,united states,21-Sep-2024,1548.57
+182,Grace wilson , Grace.wilson@Example.COM ,not-a-number,250.0,female ,France,2020-11-16,1440.97
+184,Grace thomas,Grace.at.thomas.com,,38.0,M,France,18-Feb-2022,1327.5
+153,Grace wilson , Grace.wilson@Example.COM ,(555) 686-7579,53.0,Other,canada,02-22-2021,1731.82
+57,alice JONES, alice.JONES@Example.COM ,(555) 490-4414,36.0,,France,19-Dec-2023,964.42
+70, Charlie Anderson, Charlie.Anderson@Example.COM ,,60.0,unknown,U.S.A.,01-03-2021,
+192,frank JONES, frank.JONES@Example.COM ,+1-555-3844,79.0,,U.S.A.,"March 21, 2023",963.81
+45,jack Smith, jack.Smith@Example.COM ,5559663532,71.0,FEMALE,germany,15-Jun-2019,477.14
+189,EVE wilson ,EVE.at.wilson.com,not-a-number,77.0,M,Canada,,890.67
+20,henry MOORE, henry.MOORE@Example.COM ,+1-555-1713,61.0,Male,france,09-Sep-2019,1160.54
+7,alice Anderson, alice.Anderson@@Example.COM ,not-a-number,46.0,FEMALE,UK,13-Sep-2018,457.68
+56,EVE Smith, EVE.Smith@Example.COM ,(555) 489-5300,32.0,Other,united kingdom,14-May-2020,658.35
+76,jack MOORE, jack.MOORE@Example.COM ,5558213335,77.0,unknown,france,23/04/2019,119.18
+1,BOB Smith, BOB.Smith@Example.COM ,(555) 795-6890,23.0,unknown,united states,,
+173,alice wilson , alice.wilson@Example.COM ,555.518.9737,50.0,unknown,,"August 06, 2021",1977.26
+136,BOB Anderson,,555.180.1083,29.0,M,canada,05/01/2023,1242.2
+128,Grace brown, Grace.brown@Example.COM ,(555) 800-5614,20.0,Male,,2024-12-20,86.95
+177,frank  Taylor,frank.at.Taylor.com,+1-555-3525,67.0,M,france,06-05-2018,1266.4
+69,henry wilson ,,not-a-number,76.0,Other,united states,02-08-2020,1275.96
+168, Charlie wilson ,Charlie.at.wilson.com,,250.0,Other,Germany,"July 20, 2021",493.37
+137,BOB MOORE,BOB.at.MOORE.com,(555) 527-3174,-5.0,f,U.S.A.,23-Sep-2022,14.46
+43,  iris MOORE, iris.MOORE@Example.COM ,+1-555-8238,24.0,f,Germany,2020-10-07,469.12
+111,alice MOORE, alice.MOORE@Example.COM ,5559801251,32.0,f,France,31/02/2023,1588.4
+90,henry Anderson, henry.Anderson@Example.COM ,not-a-number,37.0,FEMALE,INDIA,"November 11, 2021",236.13
+73,diana  brown, diana.brown@@Example.COM ,5551388971,,male,canada,27/08/2018,1333.04
+24,Grace brown, Grace.brown@Example.COM ,555.931.9906,45.0,male,USA,2020-08-16,
+143,henry Anderson, henry.Anderson@Example.COM ,not-a-number,,FEMALE,france,2018-03-22,-258.0
+186, Charlie wilson ,,,65.0,Male,Canada,2018-04-08,1351.1
+93, Charlie thomas, Charlie.thomas@Example.COM ,not-a-number,25.0,Female,U.S.A.,14-May-2021,1990.95
+104,Grace Anderson, Grace.Anderson@Example.COM ,5551197443,42.0,Male,germany,"December 17, 2024",359.13
+152,jack wilson , jack.wilson@Example.COM ,5556799911,72.0,Male,,05-12-2022,1484.72
+130,henry Anderson, henry.Anderson@Example.COM ,5552004403,57.0,f,france,2020-10-02,1397.89
+68,alice JONES, alice.JONES@Example.COM ,not-a-number,76.0,Male,Germany,17/10/2020,755.84
+26,jack Smith, jack.Smith@Example.COM ,,,M,Germany,"June 22, 2021",666.48
+197,diana  MOORE, diana.MOORE@Example.COM ,555.938.3606,57.0,Other,,12-04-2018,1582.52
+176,henry Anderson, henry.Anderson@@Example.COM ,5554941905,35.0,Female,GERMANY,2022-10-01,1986.77

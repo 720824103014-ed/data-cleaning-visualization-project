@@ -1,0 +1,22 @@
+category,metric,value
+cleaning,initial_rows,225
+cleaning,invalid_ages_nulled,25
+cleaning,negative_amounts_nulled,11
+cleaning,exact_duplicates_removed,25
+cleaning,partial_duplicates_removed,0
+cleaning,missing_before_impute,"{'Customer_ID': 0, 'Name': 0, 'Email': 47, 'Phone': 101, 'Age': 31, 'Gender': 54, 'Country': 8, 'Registration_Date': 24, 'Purchase_Amount': 20}"
+cleaning,rows_dropped_missing_required,0
+cleaning,final_rows,200
+cleaning,missing_after_impute,"{'Customer_ID': 0, 'Name': 0, 'Email': 47, 'Phone': 101, 'Age': 0, 'Gender': 0, 'Country': 0, 'Registration_Date': 0, 'Purchase_Amount': 0}"
+validation,missing_columns,[]
+validation,invalid_emails,0
+validation,invalid_phones,0
+validation,invalid_genders,0
+validation,invalid_ages,0
+validation,invalid_amounts,0
+quality_score,Completeness,91.78%
+quality_score,Uniqueness,100.0%
+quality_score,Validity,100.0%
+quality_score,Consistency,100.0%
+quality_score,Accuracy,100.0%
+quality_score,Overall,98.36%

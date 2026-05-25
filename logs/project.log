@@ -1,0 +1,17 @@
+2026-05-25 16:34:15,816 | INFO    | data_cleaning | ===== PIPELINE START =====
+2026-05-25 16:34:15,816 | INFO    | data_cleaning | No raw dataset found — generating sample dirty dataset.
+2026-05-25 16:34:15,846 | INFO    | data_cleaning | Loading dataset: data/raw/sample_dirty_dataset.csv
+2026-05-25 16:34:15,848 | INFO    | data_cleaning | Loaded with encoding=utf-8
+2026-05-25 16:34:15,848 | INFO    | data_cleaning | Loaded shape=(225, 9)
+2026-05-25 16:34:15,848 | INFO    | data_cleaning | Standardizing text columns (Name, Email, Phone, Gender, Country, Date)
+2026-05-25 16:34:15,959 | INFO    | data_cleaning | Removed 25 exact and 0 partial duplicates
+2026-05-25 16:34:15,961 | INFO    | data_cleaning | Filled Age missing with median=48.0
+2026-05-25 16:34:15,963 | INFO    | data_cleaning | Filled Purchase_Amount missing with median=1074.57
+2026-05-25 16:34:15,964 | INFO    | data_cleaning | Filled Gender missing with mode=Female
+2026-05-25 16:34:15,965 | INFO    | data_cleaning | Filled Country missing with mode=Germany
+2026-05-25 16:34:15,965 | INFO    | data_cleaning | Forward/backward-filled Registration_Date
+2026-05-25 16:34:15,974 | INFO    | data_cleaning | Wrote cleaned dataset: data/cleaned/cleaned_dataset.csv ((200, 9))
+2026-05-25 16:34:15,977 | INFO    | data_cleaning | Validation complete. Overall quality score: 98.36%
+2026-05-25 16:34:16,185 | INFO    | data_cleaning | Reports written to reports/
+2026-05-25 16:34:17,287 | INFO    | data_cleaning | Saved visualizations to visuals/
+2026-05-25 16:34:17,287 | INFO    | data_cleaning | ===== PIPELINE COMPLETE =====

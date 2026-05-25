@@ -1,0 +1,46 @@
+============================================================
+DATA CLEANING & VALIDATION REPORT
+============================================================
+
+[CLEANING STATISTICS]
+  - initial_rows: 225
+  - invalid_ages_nulled: 25
+  - negative_amounts_nulled: 11
+  - exact_duplicates_removed: 25
+  - partial_duplicates_removed: 0
+  - missing_before_impute: {'Customer_ID': 0, 'Name': 0, 'Email': 47, 'Phone': 101, 'Age': 31, 'Gender': 54, 'Country': 8, 'Registration_Date': 24, 'Purchase_Amount': 20}
+  - rows_dropped_missing_required: 0
+  - final_rows: 200
+  - missing_after_impute: {'Customer_ID': 0, 'Name': 0, 'Email': 47, 'Phone': 101, 'Age': 0, 'Gender': 0, 'Country': 0, 'Registration_Date': 0, 'Purchase_Amount': 0}
+
+[VALIDATION CHECKS]
+  - missing_columns: []
+  - invalid_emails: 0
+  - invalid_phones: 0
+  - invalid_genders: 0
+  - invalid_ages: 0
+  - invalid_amounts: 0
+
+[DATA QUALITY SCORE]
+  - Completeness  : 91.78%
+  - Uniqueness    : 100.0%
+  - Validity      : 100.0%
+  - Consistency   : 100.0%
+  - Accuracy      : 100.0%
+  - Overall       : 98.36%
+
+[FINAL DATASET STATISTICS]
+        Customer_ID       Name  ... Registration_Date Purchase_Amount
+count        200.00        200  ...               200          200.00
+unique          NaN         73  ...               168             NaN
+top             NaN  Bob Smith  ...        2023-12-24             NaN
+freq            NaN          6  ...                 3             NaN
+mean         100.50        NaN  ...               NaN         1053.72
+std           57.88        NaN  ...               NaN          532.35
+min            1.00        NaN  ...               NaN           14.46
+25%           50.75        NaN  ...               NaN          653.36
+50%          100.50        NaN  ...               NaN         1074.57
+75%          150.25        NaN  ...               NaN         1443.93
+max          200.00        NaN  ...               NaN         1997.49
+
+[11 rows x 9 columns]
